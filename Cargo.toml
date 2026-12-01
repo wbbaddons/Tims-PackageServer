@@ -19,7 +19,7 @@ bcrypt = "0.19.3"
 config = "0.15.16"
 digest-io = "0.1.0"
 env_logger = "0.11.6"
-fluent-langneg = { version = "0.13.0", default-features = false }
+fluent-langneg = { version = "0.14.2", default-features = false }
 fluent-templates = { version = "0.9.4", default-features = false , features = [ "use-ignore" ]}
 futures = { version = "0.3.31", default-features = false, features = [ "async-await" ] }
 futures-util = { version = "0.3.32", default-features = false }
